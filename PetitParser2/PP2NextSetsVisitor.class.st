@@ -6,7 +6,7 @@ Class {
 		'nextSets',
 		'currentNext'
 	],
-	#category : 'PetitParser2-Analysis'
+	#category : #'PetitParser2-Analysis'
 }
 
 { #category : #accessing }
@@ -172,7 +172,8 @@ PP2NextSetsVisitor >> visitOptional: node [
 
 { #category : #visiting }
 PP2NextSetsVisitor >> visitPP2Node: node [
-	self error: 'should provide specific implementation'
+	"self error: 'should provide specific implementation'"
+	self visitDelegate: node
 ]
 
 { #category : #visiting }
