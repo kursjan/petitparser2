@@ -99,7 +99,7 @@ PP2WaterNode >> resetStrategy [
 PP2WaterNode >> toCollection: object [
 	object isCollection ifTrue: [ ^ object ].
 	
-	^ OrderedColllection with: object 
+	^ OrderedCollection with: object 
 ]
 
 { #category : #accessing }
