@@ -30,6 +30,20 @@ PP2SeaParserTest >> seaInstance [
 ]
 
 { #category : #tests }
+PP2SeaParserTest >> testCaseInsensitiveSea [ 
+	| sea parser |
+
+	sea := self seaInstance island: 'ISLAND' asPParser caseInsensitive.
+	parser := sea.
+
+	self assert: parser parse: 'SEA island SEA'.
+	self assert: self result size equals: 3.	
+
+	self assert: parser fail: 'SEA nothin here SEA'.
+
+]
+
+{ #category : #tests }
 PP2SeaParserTest >> testNestedBlockDeepNested [
 	| block |
 
